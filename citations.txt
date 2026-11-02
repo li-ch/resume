@@ -145,7 +145,7 @@
   organization={ACM}
 }
 
-@inproceedings{bai2016enabling,
+@inproceedings{bai2016enablingconext,
   title={Enabling ECN over Generic Packet Scheduling},
   author={Bai, Wei and Chen, Kai and Chen, Li and Kim, Changhoon and Wu, Haitao},
   booktitle={Proceedings of the 12th International on Conference on emerging Networking EXperiments and Technologies},
@@ -296,7 +296,7 @@
   booktitle={EAI International Conference on Performance Evaluation Methodologies and Tools},
   pages={22--35},
   year={2021},
-  organization={Springer International Publishing Cham}
+  organization={Springer International Publishing, Cham}
 }
 
 @inproceedings{gao2020incorporating,
@@ -350,15 +350,6 @@
   author={易百忍 and 陈力 and 陈凯},
   year={2021},
   note={CN Patent CN107,480,080 A}
-}
-
-@inproceedings{nazarov2021semi,
-  title={Semi-Markov resource flow as a bit-level model of traffic},
-  author={Nazarov, Anatoly and Moiseev, Alexander and Lapatin, Ivan and Paul, Svetlana and Lizyura, Olga and Pristupa, Pavel and Peng, Xi and Chen, Li and Bai, Bo},
-  booktitle={International Conference on Distributed Computer and Communication Networks},
-  pages={220--232},
-  year={2021},
-  organization={Springer International Publishing Cham}
 }
 
 @inproceedings{zhao2022naspipe,
@@ -498,7 +489,7 @@
   booktitle={International Conference on Information Technologies and Mathematical Modelling},
   pages={116--125},
   year={2022},
-  organization={Springer Nature Switzerland Cham}
+  organization={Springer Nature Switzerland, Cham}
 }
 
 @inproceedings{gao2023dons,
@@ -539,7 +530,7 @@
   year={2023}
 }
 
-@inproceedings{qin2024understanding,
+@inproceedings{qin2024rov,
   title={Understanding Route Origin Validation (ROV) Deployment in the Real World and Why MANRS Action 1 Is Not Followed},
   author={Qin, Lancheng and Chen, Li and Li, Dan and Ye, Honglin and Wang, Yutian},
   booktitle={NDSS},
@@ -602,10 +593,9 @@
 }
 
 @article{bai2024pistis,
-  title={Pistis-RAG: A Scalable Cascading Framework Towards Trustworthy Retrieval-Augmented Generation},
-  author={Bai, Yu and Miao, Yukai and Chen, Li and Li, Dan and Ren, Yanyu and Xie, Hongtao and Yang, Ce and Cai, Xuhui},
-  journal={arXiv e-prints},
-  pages={arXiv--2407},
+  title={Pistis-RAG: A Scalable Cascading Framework Towards TrustworthY Retrieval-Augmented Generation},
+  author={Bai, Yu and Miao, Yukai and Chen, Li and Li, Dan and Ren, YanYu and Xie, Hongtao and Yang, Ce and Cai, Xuhui},
+  journal={arXiv preprint arXiv:2407.00072},
   year={2024}
 }
 
@@ -647,13 +637,6 @@
   year={2024}
 }
 
-@article{bai2024pistis,
-  title={Pistis-RAG: Enhancing Retrieval-Augmented Generation with Human Feedback},
-  author={Bai, Yu and Miao, Yukai and Chen, Li and Wang, Dawei and Li, Dan and Ren, Yanyu and Xie, Hongtao and Yang, Ce and Cai, Xuhui},
-  journal={arXiv preprint arXiv:2407.00072},
-  year={2024}
-}
-
 @inproceedings{zhao2024fat,
   title={Fat-B Tree: Fast B tree Indexing with In-Network Memory},
   author={Zhao, Yikai and Li, Yuanpeng and Xu, Zicang and Yang, Tong and Yang, Kaicheng and Chen, Li and Yao, Xin and Zhang, Gong},
@@ -661,7 +644,7 @@
   year={2024}
 }
 
-@inproceedings{gui2025accelerating,
+@inproceedings{gui2025multiverse,
   title={Accelerating Design Space Exploration for $\{$LLM$\}$ Training Systems with Multi-experiment Parallel Simulation},
   author={Gui, Fei and Gao, Kaihui and Chen, Li and Li, Dan and Liu, Vincent and Zhang, Ran and Yang, Hongbing and Xiong, Dian},
   booktitle={22nd USENIX Symposium on Networked Systems Design and Implementation (NSDI 25)},
@@ -669,17 +652,7 @@
   year={2025}
 }
 
-@inproceedings{xial2021two,
-  title={A Two-Step Fitting Approach of Batch},
-  author={Xial, Li and Jiang, Zhaoyu and Peng, Xi and Chen, Li and Bai, Bo},
-  booktitle={Performance Evaluation Methodologies and Tools: 14th EAI International Conference, VALUETOOLS 2021, Virtual Event, October 30--31, 2021, Proceedings},
-  volume={404},
-  pages={22},
-  year={2021},
-  organization={Springer Nature}
-}
-
-@inproceedings{wang2025digital,
+@inproceedings{wang2025dce,
   title={The Digital Cybersecurity Expert: How Far Have We Come?},
   author={Wang, Dawei and Zhou, Geng and Li, Xianglong and Bai, Yu and Chen, Li and Qin, Ting and Sun, Jian and Li, Dan},
   booktitle={2025 IEEE Symposium on Security and Privacy (SP)},
@@ -704,7 +677,7 @@
   year={2025}
 }
 
-@inproceedings{wang2025resolving,
+@inproceedings{wang2025zoom,
   title={Resolving Packets from Counters: Enabling Multi-scale Network Traffic Super Resolution via Composable Large Traffic Model},
   author={Wang, Xizheng and Liu, Libin and Chen, Li and Li, Dan and Miao, Yukai and Bai, Yu},
   booktitle={22nd USENIX Symposium on Networked Systems Design and Implementation (NSDI 25)},
@@ -717,15 +690,6 @@
   author={Liu, Peipei and Sun, Jian and Sun, Rongkang and Chen, Li and Yan, Zhaoteng and Zhang, Peizheng and Sun, Dapeng and Wang, Dawei and Zhang, Xiaoling and Li, Dan},
   journal={arXiv preprint arXiv:2503.07215},
   year={2025}
-}
-
-@inproceedings{lizyura2023real,
-  title={Real Waiting Time in Single-Server Resource Queue with Markovian Arrival Process},
-  author={Lizyura, Anatoly Olga and Moiseev, Alexander and Lapatin, Ivan and Paul, Svetlana and Pristupa, Pavel and Peng, Xi and Chen, Li and Bai, Bo},
-  booktitle={Information Technologies and Mathematical Modelling. Queueing Theory and Applications: 21st International Conference, ITMM 2022, Karshi, Uzbekistan, October 25--29, 2022, Revised Selected Papers},
-  pages={116},
-  year={2023},
-  organization={Springer Nature}
 }
 
 @inproceedings{wang2025exploiting,
@@ -766,4 +730,229 @@
   booktitle={34th USENIX Security Symposium (USENIX Security 25)},
   pages={3517--3535},
   year={2025}
+}
+
+@inproceedings{ren2025transcending,
+  title={Transcending Cost-Quality Tradeoff in Agent Serving via Session-Awareness},
+  author={Ren, Yanyu and Chen, Li and Li, Dan and Wang, Xizheng and Wu, Zhiyuan and Miao, Yukai and Bai, Yu},
+  booktitle={The Thirty-ninth Annual Conference on Neural Information Processing Systems},
+  year={2025}
+}
+
+@inproceedings{zhou2025saip,
+  title={SAIP: Accurate Detection of Anycast Servers with the Rise of Regional Anycast},
+  author={Zhou, Ke and Wang, Shuai and Chen, Li and Li, Dan and Zhang, Shuhan},
+  booktitle={IEEE INFOCOM 2025-IEEE Conference on Computer Communications},
+  pages={1--10},
+  year={2025},
+  organization={IEEE}
+}
+
+@inproceedings{huang2025measuring,
+  title={Measuring the Time Source Vulnerabilities in the NTP Ecosystem},
+  author={Huang, Zhentian and Wang, Shuai and Chen, Li and Li, Dan and Liu, Yilun},
+  booktitle={Proceedings of the 2025 ACM Internet Measurement Conference},
+  pages={493--510},
+  year={2025}
+}
+
+@inproceedings{ren2025towards,
+  title={Towards Automatic Network Diagram Comprehension},
+  author={Ren, Yanyu and Miao, Yukai and Chen, Li and Li, Dan and Wang, Xizheng and Bai, Yu and Wu, Zhiyuan and Long, Fei},
+  booktitle={2025 IEEE 33rd International Conference on Network Protocols (ICNP)},
+  pages={1--15},
+  year={2025},
+  organization={IEEE}
+}
+
+@article{bai2025dma,
+  title={DMA: Online RAG Alignment with Human Feedback},
+  author={Bai, Yu and Miao, Yukai and Wang, Dawei and Chen, Li and Long, Fei and Zhai, Rundi and Li, Dan and Ren, Yanyu and Liu, Tianfeng and Xie, Hongtao and others},
+  journal={arXiv preprint arXiv:2511.04880},
+  year={2025}
+}
+
+@inproceedings{huang2025preventing,
+  title={Preventing Time-Shifting Attacks by Powerful Attackers with Time Public Key Infrastructure},
+  author={Huang, Zhentian and Wang, Shuai and Chen, Li and Li, Dan},
+  booktitle={Proceedings of the CoNEXT'25 Student workshop},
+  pages={1--2},
+  year={2025}
+}
+
+@inproceedings{wang2026large,
+  title={A large-scale ipv6-based measurement of the starlink network},
+  author={Wang, Bingsen and Zhang, Xiaohui and Wang, Shuai and Chen, Li and Zhao, Jinwei and Li, Dan and Jiang, Yong},
+  booktitle={IEEE INFOCOM 2026-IEEE Conference on Computer Communications},
+  pages={1--10},
+  year={2026},
+  organization={IEEE}
+}
+
+@article{mo2026entworld,
+  title={EntWorld: A Holistic Environment and Benchmark for Verifiable Enterprise GUI Agents},
+  author={Mo, Ying and Bai, Yu and Sun, Dapeng and Shi, Yuqian and Miao, Yukai and Chen, Li and Li, Dan},
+  journal={arXiv preprint arXiv:2601.17722},
+  year={2026}
+}
+
+@inproceedings{wang2026osavroute,
+  title={OSAVRoute: Advancing Outbound Source Address Validation Deployment Detection with Non-Cooperative Measurement},
+  author={Wang, Shuai and Li, Ruifeng and Chen, Li and Li, Dan and Qin, Lancheng and Cao, Qian},
+  booktitle={NDSS},
+  year={2026}
+}
+
+@inproceedings{guan2026baywatch,
+  title={$\{$BayWatch$\}$: Practical $\{$Internet-Scale$\}$ Topology Monitoring with Dynamic Bayesian Estimation},
+  author={Guan, Zhongxu and Wang, Shuai and Chen, Li and Yan, Zhaoteng and Lin, Jiaye and Li, Dan and Jiang, Yong and Wang, Yingxin and Liu, Ziqian},
+  booktitle={23rd USENIX Symposium on Networked Systems Design and Implementation (NSDI 26)},
+  pages={933--949},
+  year={2026}
+}
+
+@inproceedings{long2026supercharging,
+  title={Supercharging Packet-level Network Simulation of Large Model Training via Memoization and $\{$Fast-Forwarding$\}$},
+  author={Long, Fei and Gao, Kaihui and Chen, Li and Li, Dan and Zhang, Yiwei and Gui, Fei and Xing, Yitao and Wei, Wenjia and Liu, Bingyang},
+  booktitle={23rd USENIX Symposium on Networked Systems Design and Implementation (NSDI 26)},
+  pages={1131--1151},
+  year={2026}
+}
+
+@inproceedings{liu2026cceval,
+  title={CCEval: Accurately and Confidently Evaluating Performance Metrics of Congestion Control Algorithms for Datacenter Networks},
+  author={Liu, Tianfeng and Gao, Kaihui and Chen, Li and Li, Dan and Guang, Jin and Chen, Xinyun and Liu, Vincent and Chen, Zhiyong and Zhang, Yiwei and Jin, Ni and others},
+  booktitle={NSDI},
+  year={2026}
+}
+
+@article{liu2026fastcegs,
+  title={Example Generalizing Network Configuration Synthesizer via Graph-Informed Large Language Models},
+  author={Liu, Jianmin and Chen, Li and Li, Dan and Miao, Yukai and Ma, Liyu},
+  journal={IEEE Transactions on Networking},
+  year={2026},
+  publisher={IEEE}
+}
+
+@inproceedings{xia2026real,
+  title={$\{$REAL$\}$: Emulating Control Plane at $\{$Simulator’s$\}$ Cost},
+  author={Xia, Ze and Li, Hao and Fu, Jinyu and Wan, Xin and Dang, Yihan and Shan, Danfeng and Chen, Li and Zhang, Peng},
+  booktitle={23rd USENIX Symposium on Networked Systems Design and Implementation (NSDI 26)},
+  pages={1861--1877},
+  year={2026}
+}
+
+@inproceedings{teng2026accurate,
+  title={Accurate and Stable AS Relationship Inference via Trusted Seeds and Semi-Supervised Learning},
+  author={Teng, Siyuan and Qin, Lancheng and Chen, Li and Li, Dan and Li, Ruifeng and Wu, Jianping},
+  booktitle={IEEE INFOCOM 2026-IEEE Conference on Computer Communications},
+  pages={1--10},
+  year={2026},
+  organization={IEEE}
+}
+
+@inproceedings{long2026optiflow,
+  title={OptiFlow: Towards LLM-Driven Optimization of Collective Communication Algorithms},
+  author={Long, Fei and Yang, Ziyue and Gao, Kaihui and Wang, Shuai and Chen, Li and Niu, Zhixiong and Shu, Ran and Cheng, Wenxue and Cheng, Peng and Xiong, Yongqiang and others},
+  booktitle={Proceedings of the 10th Asia-Pacific Workshop on Networking},
+  pages={73--81},
+  year={2026}
+}
+
+@inproceedings{chen2026algebraic,
+  title={An Algebraic Framework for Source Address Validation},
+  author={Chen, Li and Liu, Libin and Yang, Wenzhou and Li, Dan},
+  booktitle={Proceedings of the 2026 Applied Networking Research Workshop},
+  pages={40--46},
+  year={2026}
+}
+
+@article{chen2026fewer,
+  title={Fewer Paths, Better Performance: Understanding the ZCube Topology through Braess's Paradox},
+  author={Chen, Li},
+  journal={arXiv preprint arXiv:2607.21893},
+  year={2026}
+}
+
+@inproceedings{ren2026networked,
+  title={Networked Agent Memory and Causality Representation: Experiences towards Interpretable Cloud-Scale Root-Causing},
+  author={Ren, Yanyu and Lin, Xianshang and Wang, Chenxu and Chen, Li and Wang, Shuai and Gao, Kaihui and Li, Dan and Bai, Yunfeng and Tian, Chen and Zhang, Xinlei and others},
+  booktitle={Proceedings of the ACM SIGCOMM 2026 Conference},
+  pages={787--808},
+  year={2026}
+}
+
+@article{wu2025communication,
+  title={Communication-Efficient Serving for Video Diffusion Models with Latent Parallelism},
+  author={Wu, Zhiyuan and Wang, Shuai and Chen, Li and Gao, Kaihui and Li, Dan and Ren, Yanyu and Zhang, Qiming and Wang, Yong},
+  journal={arXiv preprint arXiv:2512.07350},
+  year={2025}
+}
+
+@inproceedings{chen2026preccl,
+  title={PReCCL: Performant and Resilient Collective Communication via Integrated Inband Telemetry and Workload Reallocation},
+  author={Chen, Zhiyong and Gao, Kaihui and Chen, Li and Yan, Rui and Yan, Zihan and Gui, Fei and Li, Dan and Cao, Jiamin and Gao, Jiaqi},
+  booktitle={Proceedings of the ACM SIGCOMM 2026 Conference},
+  pages={396--414},
+  year={2026}
+}
+
+@inproceedings{xie2026open,
+  title={Open the Floodgates in a Digital Twin: Experiences of Building Spillway for 100M+-User Signaling Storms in Cellular Core Network},
+  author={Xie, Hongtao and Liu, Jianmin and Yang, Ce and He, Yu and Chen, Li and Li, Dan and Fu, Mineng and Chen, Xi and Chen, Siyu},
+  booktitle={Proceedings of the ACM SIGCOMM 2026 Conference},
+  pages={1779--1797},
+  year={2026}
+}
+
+@article{abbasli2026claim,
+  title={Claim-Level Confidence Calibration for Reliable Decision Making with Large Language Models},
+  author={Abbasli, Toghrul and Toyoda, Kentaroh and Wang, Yuan and Chen, Li},
+  journal={arXiv preprint arXiv:2608.22483},
+  year={2026}
+}
+
+@inproceedings{jin2026heraclass,
+  title={HeraClass: Towards Open-World Network Flow Classification via Traffic-Language Mapping},
+  author={Jin, Ni and Liu, Libin and Miao, Yukai and Chen, Li and Li, Dan and Wang, Xizheng and Xu, Xiuting and Cui, Baojiang},
+  booktitle={2026 IEEE/ACM International Symposium on Quality of Service (IWQoS)},
+  pages={1--10},
+  year={2026},
+  organization={IEEE}
+}
+
+@article{zhang2026hieronym,
+  title={Hieronym: Leveraging Hierarchical Multi-Source Information for Function Renaming in Stripped Binary},
+  author={Zhang, Xiaoling and Sun, Jian and Wang, Dawei and Wang, Chongyu and Chen, Li and Yan, Zhaoteng and Liu, Peipei and Zhang, Lixiao and Li, Dan},
+  journal={arXiv preprint arXiv:2609.12457},
+  year={2026}
+}
+
+@article{liu2026binary,
+  title={Binary Decompilation LLM with Feedback-Driven Multi-Turn Refinement},
+  author={Liu, Peipei and Sun, Jian and Xing, Mingzhe and Zeng, Yicheng and Yan, Zhaoteng and Zhang, Lixiao and Chen, Li and Li, Dan},
+  journal={arXiv preprint arXiv:2606.16162},
+  year={2026}
+}
+
+@inproceedings{liu2026codeinverter,
+  title={The CodeInverter Suite: Structure-and Data-Aware Binary Decompilation with Efficient LLMs},
+  author={Liu, Peipei and Sun, Jian and Sun, Rongkang and Chen, Li and Yan, Zhaoteng and Zhang, Xiaoling and Wang, Dawei and Sun, Dapeng and Zhang, Peizheng and Li, Dan},
+  booktitle={Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering},
+  pages={3278--3289},
+  year={2026}
+}
+
+@article{chen2026autotunebench,
+  title={AutoTuneBench: Trustworthy Measurement for Agent Auto-Tuning of LLM Serving Engines},
+  author={Chen, Li},
+  journal={arXiv preprint arXiv:2609.18123},
+  year={2026}
+}
+
+@article{liu2026surprising,
+  title={The Surprising Effectiveness of LLMs in BGP Security: Mining An Unprecedented Amount of Incidents and Boosting Anomaly Detection},
+  author={Liu, Libin and Yang, Wenzhou and Chen, Li and Li, Dan and Xu, Xiuting},
+  journal={arXiv preprint arXiv:2608.22812},
+  year={2026}
 }
