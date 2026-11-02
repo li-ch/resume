@@ -956,3 +956,10 @@
   journal={arXiv preprint arXiv:2608.22812},
   year={2026}
 }
+
+@inproceedings{luo2026fractal,
+  title={Task-and-Model-Aware Fractal-Consistency for Efficient {LLM} Reasoning},
+  author={Luo, Ziqiu and Liu, Jianmin and Miao, Yukai and Chen, Li and Li, Dan},
+  booktitle={Forty-third International Conference on Machine Learning},
+  year={2026}
+}
