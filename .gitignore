@@ -27,3 +27,5 @@ _testmain.go
 *.exe
 *.test
 *.prof
+statement-2026.txt
+AGENTS.md
