@@ -963,3 +963,35 @@
   booktitle={Forty-third International Conference on Machine Learning},
   year={2026}
 }
+
+@article{chen2026babelfish,
+  title={BabelFish: Decoupled Transport and Buffering for Full-Duplex Multimodal Serving Over Real {WANs}},
+  author={Chen, Li},
+  journal={arXiv preprint arXiv:2612.30159},
+  year={2026}
+}
+
+@inproceedings{zhang2026hieronymccs,
+  title={Hieronym: Leveraging Hierarchical Multi-Source Information for Function Renaming in Stripped Binary},
+  author={Zhang, Xiaoling and Sun, Jian and Wang, Dawei and Wang, Chongyu and Chen, Li and Yan, Zhaoteng and Liu, Peipei and Zhang, Lixiao and Li, Dan},
+  booktitle={Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security},
+  pages={6684--6698},
+  year={2026}
+}
+
+@article{gao2026scalable,
+  title={Scalable Discrete Event Network Simulation Based on Data-Oriented Design},
+  author={Gao, Kaihui and Chen, Li and Li, Dan and Liu, Vincent and Wang, Xizheng and Zhang, Ran and Lu, Lu},
+  journal={IEEE Transactions on Parallel and Distributed Systems},
+  pages={1--16},
+  year={2026}
+}
+
+@article{ding2026learning,
+  title={Learning for Accelerated Traffic Engineering With Differentiable Network Modeling},
+  author={Ding, Wenlong and Liu, Libin and Chen, Li and Xu, Hong},
+  journal={IEEE Transactions on Network Science and Engineering},
+  volume={13},
+  pages={25--36},
+  year={2026}
+}
